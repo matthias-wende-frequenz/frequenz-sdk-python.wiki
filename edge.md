@@ -5,5 +5,5 @@ graph LR;
     ComponentMetricActor-->DecissionMaker;
     DecissionMaker-->PowerManager;
     PowerManager-->MicroGridApi;
-    MicroGridApi--...-->Modbus
+    MicroGridApi--backend-->Modbus
 ```
